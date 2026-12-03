@@ -669,6 +669,8 @@ section.section { padding: 56px 0; }
 }
 .site-footer img { height: 22px; margin: 0 auto 10px; }
 .site-footer a { color: rgba(255,255,255,0.85); }
+.site-footer p { line-height: 1.9; }
+.site-footer strong { display: block; color: #fff; font-size: 13px; margin-bottom: 4px; }
 
 /* ---------------- Badge toast ---------------- */
 #badge-toast {
